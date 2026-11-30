@@ -20,7 +20,9 @@
     import { toUrl } from '@/lib/utils';
     import { dashboard } from '@/routes';
     import categoriesRoute from '@/routes/categories';
+    import productsRoute from '@/routes/products';
     import Car from '@lucide/svelte/icons/car';
+    import Package from '@lucide/svelte/icons/package';
     import type { NavItem } from '@/types';
 
     let {
@@ -39,6 +41,11 @@
             title: 'Categories',
             href: categoriesRoute.index(),
             icon: Car,
+        },
+        {
+            title: 'Products',
+            href: productsRoute.index(),
+            icon: Package,
         },
     ];
 
